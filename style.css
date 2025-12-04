@@ -23,10 +23,10 @@ body {
 
 .bee-container img {
     display: block;
-    height: 100%;
     /* Zachová pomer strán podľa výšky kontajnera */
-    width: auto;
+    height: 100%;
     /* Šírka sa dopočíta */
+    width: auto;
     position: absolute;
     top: 0;
     left: 0;
