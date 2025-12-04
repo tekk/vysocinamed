@@ -1,0 +1,33 @@
+body {
+    background-color: black;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Vycentrovanie včely na stred obrazovky - toto tam nedávať */
+}
+
+.bee-container {
+    /* Šírka a výška sa nastavia dynamicky v JS, alebo tu môžeme dať fixné */
+    /* Pre istotu dáme relatívnu pozíciu */
+    position: relative;
+
+    /* Toto je kľúčové - skryje časť obrázka mimo rámu */
+    overflow: hidden;
+
+    /* Len pre ukážku, toto nastaviť na napr. 50px */
+    width: 200px;
+    height: 200px;
+}
+
+.bee-container img {
+    display: block;
+    height: 100%;
+    /* Zachová pomer strán podľa výšky kontajnera */
+    width: auto;
+    /* Šírka sa dopočíta */
+    position: absolute;
+    top: 0;
+    left: 0;
+}
